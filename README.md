@@ -1,6 +1,6 @@
 # Microservice QA skills
 
-For QA engineers and SDETs who need to design API checks, automate approved cases or assess what a green run actually proves. The [37 entry points](.agents/skills/INDEX.md) include nine QA specialists, one optional advisor, 20 engineering skills and seven productivity skills.
+For QA engineers and SDETs who need to design API checks, automate approved cases or assess what a green run actually proves. The [39 entry points](.agents/skills/INDEX.md) include eleven QA specialists, one optional advisor, 20 engineering skills and seven productivity skills.
 
 ## Quick start
 
@@ -13,6 +13,7 @@ Open this checkout in Codex and try `$ask I have 2,900 passing tests. Which evid
 | Assess cases or implement approved ones | `$qa-zephyr-case-review` or `$qa-playwright-api-authoring` |
 | Isolate data and cleanup | `$qa-api-test-data` |
 | Audit suite confidence or inspect one Playwright spec | `$ai-qa-review` or `$qa-playwright-api-review` |
+| Debug a reported software bug or refine a prompt | `$bug-hunter` or `$prompt-engineering` |
 | Investigate a failed or flaky run | `$qa-api-failure-triage` |
 
 ## Local installation
@@ -48,7 +49,7 @@ npm run test:api
 
 For actual QA, use the consuming project's commands, authentication and agreed requirements. Offline Zephyr normalization needs Python 3; other workflows use the consuming project's existing tools. No runner, installer, registry, context generator or evaluation system is needed.
 
-`npm run test:skills` needs Python 3 and checks all 37 skill entrypoints, index coverage, local Markdown links, JSON resources and Zephyr normalization. These checks validate packaging and the normalizer, not agent behavior across every workflow.
+`npm run test:skills` needs Python 3 and checks all 39 skill entrypoints, index coverage, local Markdown links, JSON resources and Zephyr normalization. These checks validate packaging and the normalizer, not agent behavior across every workflow.
 
 ## Use with a real microservice
 
@@ -70,13 +71,13 @@ The advisor draws on [Matt Pocock’s routing design](https://github.com/mattpoc
 
 ## Selected upstream integration
 
-Adapted guidance covers observable service boundaries, executable test slices, dependency-aware clarification and concise handoffs. Selected guidance extends four QA skills. The engineering and productivity collections are also available as separate adapted skills alongside the nine QA skills. License notices are consolidated in the root [LICENSE](LICENSE). Upstream plugin packaging, automatic issue-tracker setup and Git history are not imported.
+Adapted guidance covers observable service boundaries, executable test slices, dependency-aware clarification and concise handoffs. Selected guidance extends four QA skills. The engineering and productivity collections are also available as separate adapted skills alongside the eleven QA skills. License notices are consolidated in the root [LICENSE](LICENSE). Upstream plugin packaging, automatic issue-tracker setup and Git history are not imported.
 
 Local archives under local-archive/, dependencies, reports, authentication caches and private environment files are ignored. Historical evaluation tooling is outside the active setup.
 
 ## Engineering and productivity workflows
 
-The [skill index](.agents/skills/INDEX.md) lists every entry point and the linked paths. Use `$to-spec` and `$to-tickets` for planning; `$implement` or `$implement-spec` for scoped delivery; `$code-review` for product diffs and `$pr` for a PR draft. API automation still uses the nine QA skills. A small task can start directly with its implementation or QA skill.
+The [skill index](.agents/skills/INDEX.md) lists every entry point and the linked paths. Use `$to-spec` and `$to-tickets` for planning; `$implement` or `$implement-spec` for scoped delivery; `$code-review` for product diffs and `$pr` for a PR draft. API automation still uses the eleven QA skills. A small task can start directly with its implementation or QA skill.
 
 Use `$grill-me` for discussion, `$grill-with-docs` to record agreed terms, `$to-questionnaire` to draft stakeholder questions, `$wait-what` for a simpler explanation, `$handoff` to transfer work, `$teach` for practice and `$retro` for reflection. `$choose-workflow` helps choose a route when requested. The setup entry point is optional; there is no tracker or plugin prerequisite.
 

@@ -17,7 +17,7 @@ class SkillPackagingTests(unittest.TestCase):
     def test_metadata_and_index(self):
         index = (SKILLS / 'INDEX.md').read_text()
         entries = list(SKILLS.glob('*/SKILL.md'))
-        self.assertEqual(len(entries), 37)
+        self.assertEqual(len(entries), 39)
         self.assertCountEqual(re.findall(r'\]\(([^/]+)/SKILL.md\)', index),
                               [entry.parent.name for entry in entries])
         policy = (SKILLS / 'ask/agents/openai.yaml').read_text()

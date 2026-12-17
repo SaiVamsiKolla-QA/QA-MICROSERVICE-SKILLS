@@ -4,7 +4,7 @@
 
 - [ask](ask/SKILL.md) — Describe the testing problem and get one verified next step. Invoke any specialist directly when the goal is clear.
 
-## QA (9)
+## QA (11)
 
 Choose one primary skill. Context skills support onboarding, stale facts, focused selection and handoffs; neither is mandatory before every edit.
 
@@ -12,6 +12,8 @@ Choose one primary skill. Context skills support onboarding, stale facts, focuse
 |---|---|---|---|
 | [ai-qa-review](ai-qa-review/SKILL.md) | Can we trust a passing suite? | Risk sample, rules and runs → assertion findings and release gaps | Specific Playwright file → qa-playwright-api-review |
 | [api-testing](api-testing/SKILL.md) | What scenarios or regressions matter? | Rules, contracts or diff and consumers → risk plan or requested tests | Approved case implementation → qa-playwright-api-authoring |
+| [bug-hunter](bug-hunter/SKILL.md) | Investigate a reported software bug | Symptom and reproduction → cause and verified fix when requested | Failed API run classification → qa-api-failure-triage |
+| [prompt-engineering](prompt-engineering/SKILL.md) | Improve a prompt or template | Goal and examples → revised prompt and evaluation criteria | Skill instructions → writing-for-agents |
 | [context-engineering](context-engineering/SKILL.md) | Which sources still apply? | Task and competing revisions → focused evidence and gaps | Durable onboarding → qa-project-context |
 | [qa-api-failure-triage](qa-api-failure-triage/SKILL.md) | Why did this run fail? | Redacted trace, target and oracle → classification and next check | Known product reproduction → diagnosing-bugs |
 | [qa-api-test-data](qa-api-test-data/SKILL.md) | How do we isolate records? | Ownership and lifecycle → factories and teardown | Audit only → qa-playwright-api-review |
