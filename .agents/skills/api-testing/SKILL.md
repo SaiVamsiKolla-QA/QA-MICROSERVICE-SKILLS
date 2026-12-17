@@ -9,6 +9,8 @@ For implementation read the target project's AGENTS.md, optional `.agents/qa-pro
 
 For design or impact advice, stop at a prioritized plan. Use [scenario selection and change analysis](references/design.md) for coverage decisions and [service boundaries](references/services.md) for compatibility, async, integration or performance questions. Inspect runner configuration only for implementation or feasibility.
 
+Check inclusive limits and adjacent rejections. For a known page or complete list verify eligible IDs appear and excluded IDs stay absent. Empty loops can pass.
+
 ## Workflow
 
 1. Select requirement clauses and API operations for the requested coverage. Preserve existing Zephyr IDs and mappings where applicable; general probes need no invented approved case ID. Use qa-playwright-api-authoring instead for a reviewed approved-case handoff.
@@ -19,7 +21,7 @@ For design or impact advice, stop at a prioritized plan. Use [scenario selection
 6. Use documented latency and payload budgets when supplied; do not impose example thresholds. Keep the API and its owned database real for integration tests; virtualize genuine third parties according to the environment design.
 7. Run the scoped tests in the authorized test environment. Record commands, target/version, results, skipped checks, and missing coverage. Use optional fault controls only when authorized and useful in a disposable environment; report detection separately from a green run.
 
-When building or extending tests, read [executable API slices](references/incremental-api-tests.md). Complete and run one observable behavior before expanding coverage; a healthy existing service needs no artificially failing test.
+Run one complete observable behavior before expanding. Healthy behavior needs no manufactured failure. See [executable slices](references/incremental-api-tests.md) for boundary selection.
 
 ## Stable state, cleanup and coverage invariants
 
@@ -39,12 +41,12 @@ Examples are templates: replace endpoints, statuses, payloads, schema policy, cr
 
 Executable tests, case-to-assertion mapping, setup/cleanup, execution evidence, and blocked or uncovered requirements. Report authored and executed tests separately. Test commands run in the automation project, which supplies dependencies and API access.
 
-When organizing or extending suites, read [readable JavaScript patterns](references/maintainable-javascript.md). Keep requests and business assertions visible, reuse small meaningful fixtures/helpers, and use normal multi-line formatting. Preserve the target language/module system; do not migrate to TypeScript or add generic wrappers.
+Keep requests, inputs and independent assertions visible. Reuse small fixtures, multiline JavaScript and existing language/module conventions. Avoid migrations and generic wrappers. See [suite organization](references/maintainable-javascript.md) when restructuring.
 
 Read [HTTP contracts](references/http-contracts.md) when handling bodyless responses, redirects or cookie authentication. Keep existing schema libraries and contract-derived expectations; do not weaken product-failure assertions.
 
-For JavaScript changes, follow the [shared coding standard](references/javascript.md). Load [selected naming/module/async/error patterns](references/modern-javascript.md) only when those choices matter. Keep business actions and independent expectations visible; reuse the existing fixture/data example.
+Await dependent operations and preserve failure causes. Consult [coding standards](references/javascript.md) or [module and async patterns](references/modern-javascript.md) for unresolved implementation choices.
 
 ## Execution
 
-Use the consuming project's package scripts and Playwright configuration directly. Check prerequisites and environment-variable names before execution. Read [execution notes](references/tools-integration.md) only when needed; no repository runner or registry is required.
+Before authorized runs check project scripts, Playwright config, prerequisites and variable names. See [execution notes](references/tools-integration.md) for setup issues.

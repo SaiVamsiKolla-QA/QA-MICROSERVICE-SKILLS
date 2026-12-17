@@ -5,7 +5,7 @@ Maintain eleven reusable QA skills and the optional ask advisor plus engineering
 ## Working approach
 
 - Establish the requested outcome and read only relevant files. State assumptions that affect business behavior; resolve material contract ambiguity before dependent changes. Continue unblocked work.
-- Choose one primary skill from [.agents/skills/INDEX.md](.agents/skills/INDEX.md). Use another only for distinct supporting work. Follow links only when that task needs them; do not run an entire workflow for a small edit. Context skills are optional for onboarding, stale/broad context or handoffs; small changes need no packet or new mapping file.
+- Use a known specialist directly. For discovery consult only the relevant [index section](.agents/skills/INDEX.md). Use another only for distinct supporting work. Follow links only when that task needs them; do not run an entire workflow for a small edit. Context skills are optional for onboarding, stale/broad context or handoffs; small changes need no packet or new mapping file.
 - Make focused changes, preserve user work and reuse existing dependencies, fixtures and conventions. Avoid speculative abstractions. Keep only resources required by the skills or actual automation.
 - Verify the changed behavior with appropriate existing checks. Report actual passed, failed, skipped, blocked or unrun results. A green run proves only its executed assertions. No mandatory audit campaign, historical report or fault-injection ceremony.
 

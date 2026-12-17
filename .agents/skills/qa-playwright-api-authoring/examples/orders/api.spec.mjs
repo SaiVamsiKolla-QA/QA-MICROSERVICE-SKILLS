@@ -76,6 +76,24 @@ test('[ZEP-107] R1 accepted quantity boundaries', async ({ api }) => {
 });
 
 // Supplemental contract probes, not additional approved Zephyr cases.
+test('R1 accepts price boundaries', async ({ api }) => {
+  for (const [unitPriceCents, totalCents] of [
+    [1, 2],
+    [10000, 20000],
+  ]) {
+    const id = api.reserve();
+    const data = payload(id, { quantity: 2, unitPriceCents });
+    const expected = { ...data, totalCents, owner: 'alice' };
+    const created = await json(await api.alice.post('/orders', { data }), 201);
+    assertOrderSchema(created);
+    expect(stableFields(created)).toEqual(expected);
+
+    const persisted = await json(await api.alice.get(`/orders/${id}`), 200);
+    assertOrderSchema(persisted);
+    expect(stableFields(persisted)).toEqual(expected);
+  }
+});
+
 test('R1 R6 invalid price has no effects', async ({ api }) => {
   for (const unitPriceCents of [0, 10001]) {
     const id = api.reserve();
@@ -86,7 +104,14 @@ test('R1 R6 invalid price has no effects', async ({ api }) => {
 
 test('R3 lists only caller-owned orders', async ({ api }) => {
   const id = api.reserve();
-  await create(api.alice, id);
+  const expected = await create(api.alice, id);
+  const owned = await json(await api.alice.get('/orders'), 200);
+  expect(Array.isArray(owned.orders)).toBe(true);
+  const matching = owned.orders.find((order) => order.id === id);
+  expect(matching, `Owner list must include ${id}`).toBeDefined();
+  assertOrderSchema(matching);
+  expect(stableFields(matching)).toEqual(expected);
+
   const list = await json(await api.bob.get('/orders'), 200);
   expect(Array.isArray(list.orders)).toBe(true);
   expect(list.orders.some((order) => order.id === id)).toBe(false);

@@ -1,6 +1,6 @@
 ---
 name: diagnosing-bugs
-description: "Diagnose a microservice product bug or performance regression using a focused reproduction and falsifiable hypotheses; use QA triage for failed-run classification."
+description: "Isolate intermittent microservice failures or performance regressions with controlled experiments. For general reported bugs use bug-hunter."
 license: MIT
 ---
 

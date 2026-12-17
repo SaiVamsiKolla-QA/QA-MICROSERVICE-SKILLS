@@ -4,7 +4,7 @@ For QA engineers and SDETs who need to design API checks, automate approved case
 
 ## Quick start
 
-Open this checkout in Codex and try `$ask I have 2,900 passing tests. Which evidence should I review first? Advice only.` The advisor reads the index and checks the relevant installed skill before recommending one next step. Ask for implementation to have it carry out authorized work. On hosts without explicit skill invocation, point directly to the [instructions](.agents/skills/ask/SKILL.md).
+Open this checkout in Codex and try `$ask I have 2,900 passing tests. Which evidence should I review first? Advice only.` The advisor starts with the QA section of the index and checks the relevant installed skill before recommending one next step. Ask for implementation to have it carry out authorized work. On hosts without explicit skill invocation, point directly to the [instructions](.agents/skills/ask/SKILL.md).
 
 | Goal | Start with |
 |---|---|
@@ -77,7 +77,7 @@ Local archives under local-archive/, dependencies, reports, authentication cache
 
 ## Engineering and productivity workflows
 
-The [skill index](.agents/skills/INDEX.md) lists every entry point and the linked paths. Use `$to-spec` and `$to-tickets` for planning; `$implement` or `$implement-spec` for scoped delivery; `$code-review` for product diffs and `$pr` for a PR draft. API automation still uses the eleven QA skills. A small task can start directly with its implementation or QA skill.
+The [skill index](.agents/skills/INDEX.md) lists each entry point by task. Use `$to-spec` and `$to-tickets` for planning; `$implement` or `$implement-spec` for scoped delivery; `$code-review` for product diffs and `$pr` for a PR draft. API automation still uses the eleven QA skills. A small task can start directly with its implementation or QA skill.
 
 Use `$grill-me` for discussion, `$grill-with-docs` to record agreed terms, `$to-questionnaire` to draft stakeholder questions, `$wait-what` for a simpler explanation, `$handoff` to transfer work, `$teach` for practice and `$retro` for reflection. `$choose-workflow` helps choose a route when requested. The setup entry point is optional; there is no tracker or plugin prerequisite.
 

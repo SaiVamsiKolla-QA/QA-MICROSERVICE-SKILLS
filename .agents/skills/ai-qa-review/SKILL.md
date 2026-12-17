@@ -42,4 +42,4 @@ For changed JavaScript, use the [shared coding standard](references/javascript.m
 
 ## Execution
 
-Use the consuming project's package scripts and Playwright configuration directly. Check prerequisites and environment-variable names before execution. Read [execution notes](references/tools-integration.md) only when needed; no repository runner or registry is required.
+Before authorized runs check project scripts, Playwright config, prerequisites and variable names. See [execution notes](references/tools-integration.md) for setup issues.

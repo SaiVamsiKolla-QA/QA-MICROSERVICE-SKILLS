@@ -202,6 +202,28 @@
     },
     {
       "requirementId": "R1",
+      "clause": "inclusive unit price endpoints",
+      "zephyrCaseId": null,
+      "scope": "supplemental contract probe; no approved case ID",
+      "testFile": ".agents/skills/qa-playwright-api-authoring/examples/orders/api.spec.mjs",
+      "testTitle": "R1 accepts price boundaries",
+      "assertion": "POST and owner GET preserve prices 1 and 10000 with totals 2 and 20000 at quantity 2",
+      "coverage": {
+        "status": "covered",
+        "reason": "Direct lab assertions; not whole-contract coverage"
+      },
+      "implementation": {
+        "status": "implemented",
+        "reason": "Runnable reference example"
+      },
+      "execution": {
+        "status": "not-run",
+        "command": null,
+        "evidence": null
+      }
+    },
+    {
+      "requirementId": "R1",
       "clause": "invalid price boundaries rejected",
       "zephyrCaseId": null,
       "scope": "supplemental contract probe; no approved case ID",
@@ -310,7 +332,29 @@
     },
     {
       "requirementId": "R3",
-      "clause": "complete owner-list semantics including own entries",
+      "clause": "owner list includes the created order",
+      "zephyrCaseId": null,
+      "scope": "supplemental contract probe; no approved case ID",
+      "testFile": ".agents/skills/qa-playwright-api-authoring/examples/orders/api.spec.mjs",
+      "testTitle": "R3 lists only caller-owned orders",
+      "assertion": "owner list contains the reserved ID with required schema and stable fields",
+      "coverage": {
+        "status": "covered",
+        "reason": "Direct lab assertions; not whole-contract coverage"
+      },
+      "implementation": {
+        "status": "implemented",
+        "reason": "Runnable reference example"
+      },
+      "execution": {
+        "status": "not-run",
+        "command": null,
+        "evidence": null
+      }
+    },
+    {
+      "requirementId": "R3",
+      "clause": "complete owner-list membership across multiple owned records",
       "zephyrCaseId": null,
       "testFile": null,
       "testTitle": null,
