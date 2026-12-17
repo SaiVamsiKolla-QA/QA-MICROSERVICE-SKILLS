@@ -18,4 +18,5 @@ jobs:
           cache: npm
       - run: npm ci --ignore-scripts
       - run: npm run quality
+      - run: npm run test:skills
       - run: npm run test:api -- --repeat-each=2 --workers=3

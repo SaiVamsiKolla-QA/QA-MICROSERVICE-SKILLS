@@ -1,6 +1,6 @@
 # Evidence-backed review examples
 
-Apply these cues only when the contract and assertions establish a problem. Local adaptation of the original smell reference; upstream hashes remain in ../SOURCE.json. Follow the target runner and fixtures.
+Apply these cues only when the contract and assertions establish a problem. Local adaptation of the original smell reference; required notices remain in the root [LICENSE](../../../../LICENSE). Follow the target runner and fixtures.
 
 ## Weak or circular oracles
 

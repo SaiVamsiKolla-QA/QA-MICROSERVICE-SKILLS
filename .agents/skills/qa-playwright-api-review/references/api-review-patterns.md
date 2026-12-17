@@ -1,6 +1,6 @@
 # Reviewing readable JavaScript API automation
 
-Load for suite organization, fixture lifetime and HTTP contract review. Adapted selectively from the four Currents references listed in [source record](currents-source.json), under the [MIT notice](currents-LICENSE.md).
+Load for suite organization, fixture lifetime and HTTP contract review. Adapted selectively from the four Currents references under the [MIT notice](../../../../LICENSE).
 
 - Can another QA engineer see the HTTP operation, meaningful inputs, ownership and independent business oracle? Small domain helpers may remove real repetition; generic clients, inheritance and callback scenario engines often obscure it. Prefer normal multi-line JavaScript ESM when that is the consumer's convention.
 - Does each case own its lifecycle without relying on another test? Reuse existing request/auth fixtures. Separate principals and inspect inherited headers/storageState, especially for anonymous access.

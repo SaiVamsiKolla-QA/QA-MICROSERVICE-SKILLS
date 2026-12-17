@@ -8,3 +8,5 @@ playwright-report/
 /local-archive/
 .auth/
 .playwright-cli/
+
+.playwright-mcp/

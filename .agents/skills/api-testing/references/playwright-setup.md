@@ -20,4 +20,4 @@ For one principal, use the built-in request fixture if inherited headers/storage
 
 The [maintained fixture](../../qa-playwright-api-authoring/examples/orders/fixtures.mjs) shows protected partial setup, early resource reservation, all-operation cleanup and disposal. Its bearer principals are synthetic lab values, not consumer defaults. Read [state/cleanup details](response-state-cleanup.md) when implementing that responsibility. Client disposal does not delete backend resources.
 
-Locally revised from the upstream setup reference recorded in ../SOURCE.json; removed TypeScript-only syntax and invented Users/login behavior. Preserve TypeScript in consumers that already use it.
+Locally revised from the upstream setup reference; removed TypeScript-only syntax and invented Users/login behavior. Preserve TypeScript in consumers that already use it.

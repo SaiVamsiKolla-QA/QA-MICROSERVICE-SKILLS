@@ -1,6 +1,6 @@
 # Testability changes need an observed problem
 
-Locally adapted from the upstream reference recorded in ../SOURCE.json. Direct construction, I/O in a handler, a broad client object or a class is not itself a defect. Cite a concrete obstacle: an important rule cannot be tested independently, tests contact an unrelated service, or repeated setup obscures diagnosis.
+Locally adapted from the upstream testability reference. Direct construction, I/O in a handler, a broad client object or a class is not itself a defect. Cite a concrete obstacle: an important rule cannot be tested independently, tests contact an unrelated service, or repeated setup obscures diagnosis.
 
 Try existing seams first. A function argument or current fixture may suffice; do not introduce interface hierarchies, dependency containers, base classes or universal pure-function rules. Propose application changes only within the authorized review scope.
 

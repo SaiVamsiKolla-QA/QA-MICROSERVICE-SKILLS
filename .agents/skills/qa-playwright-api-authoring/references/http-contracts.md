@@ -38,4 +38,4 @@ Official checks: [APIRequestContext](https://playwright.dev/docs/api/class-apire
 
 ## Corrections to the selected upstream guidance
 
-Currents testing-patterns/api-testing.md excludes redirects/HttpOnly cookies from API testing, says every response needs body assertions and suggests partial matching without full contract-policy validation. The distinctions above replace those overbroad rules. Keep genuine product failures: adjust an expectation only with cited requirement/contract evidence, never to turn a failing run green. See currents-source.json and currents-LICENSE.md for pinned attribution; this is a local adaptation, not a new skill.
+Currents testing-patterns/api-testing.md excludes redirects/HttpOnly cookies from API testing, says every response needs body assertions and suggests partial matching without full contract-policy validation. The distinctions above replace those overbroad rules. Keep genuine product failures: adjust an expectation only with cited requirement/contract evidence, never to turn a failing run green. See the root [LICENSE](../../../../LICENSE) for attribution; this is a local adaptation, not a new skill.

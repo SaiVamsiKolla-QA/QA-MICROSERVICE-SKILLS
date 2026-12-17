@@ -46,4 +46,4 @@ These adjacent invalid boundaries do not cover missing fields, malformed JSON or
 - Add file, GraphQL or webhook tests only for supported operations. Register every created object, including subscriptions, for failure-safe cleanup. Correlate asynchronous events to owned input; poll within a documented consistency window and await any test-owned listener shutdown. No listener infrastructure is prescribed here.
 - Performance checks need an agreed measurement method and budget. Orders has no SLA. Under concurrency assert precise contract statuses; a range permitting 4xx can hide failed requests.
 
-Locally revised from the upstream API reference recorded in ../SOURCE.json: removed unsupported generic snippets, fixed waits/budgets and success-only cleanup. Original source hashes are retained in the source record.
+Locally revised from the upstream API reference: removed unsupported generic snippets, fixed waits/budgets and success-only cleanup.

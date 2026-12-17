@@ -1,9 +1,7 @@
 ---
 name: context-engineering
 description: Select task-specific service, case, contract, fixture and failure context, refresh stale sources, or prepare a concise handoff for long tasks. Use when context is broad, missing, conflicting or stale; ordinary small edits can read their directly relevant files without invoking a separate context workflow.
-license: MIT
-metadata:
-  author: Addy Osmani
+
 ---
 
 # Focused context and handoff
@@ -17,4 +15,4 @@ Use this skill when context is broad, stale or conflicting, or a long task needs
 
 Output: the focused context or handoff needed for the task, including material gaps. No context packet or mapping ceremony is required for routine changes.
 
-[Source and adaptation](SOURCE.json); [license](LICENSE).
+[license](../../../LICENSE).

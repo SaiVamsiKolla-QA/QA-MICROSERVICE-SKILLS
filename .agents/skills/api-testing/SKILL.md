@@ -1,11 +1,13 @@
 ---
 name: api-testing
-description: Design and extend broader endpoint and API-contract coverage with Playwright request tests. Use qa-playwright-api-authoring to implement reviewed approved Zephyr cases.
+description: Design API scenarios, assess regression impact and extend Playwright coverage across contracts, services and asynchronous flows. Use qa-playwright-api-authoring to implement reviewed approved Zephyr cases.
 ---
 
 # Microservice API testing
 
-Read the target project's AGENTS.md, optional `.agents/qa-project-context.md`, package lockfile, Playwright configuration, representative tests, and auth/data fixtures. Follow its existing language and conventions. Use the requirements and Swagger/OpenAPI revision as the oracle; report conflicts and blocked cases instead of guessing business rules.
+For implementation read the target project's AGENTS.md, optional `.agents/qa-project-context.md`, package lockfile, Playwright configuration, representative tests, and auth/data fixtures. Follow its existing language and conventions. Use the requirements and Swagger/OpenAPI revision as the oracle; report conflicts and blocked cases instead of guessing business rules.
+
+For design or impact advice, stop at a prioritized plan. Use [scenario selection and change analysis](references/design.md) for coverage decisions and [service boundaries](references/services.md) for compatibility, async, integration or performance questions. Inspect runner configuration only for implementation or feasibility.
 
 ## Workflow
 
@@ -15,7 +17,9 @@ Read the target project's AGENTS.md, optional `.agents/qa-project-context.md`, p
 4. Cover documented success, invalid input, boundary, and permission paths. Test pagination, idempotency, webhooks, GraphQL, and auth lifecycle only when the service supports them. Verify intermediate and persisted effects through independent reads or events, including absence of unauthorized mutations.
 5. Own each test's mutable data. Prefer test-scoped fixtures and parallel namespaces over serial tests sharing IDs. Register cleanup before assertions, handle possible side effects after failed creates, and verify teardown. Keep expected arithmetic independent of the service implementation.
 6. Use documented latency and payload budgets when supplied; do not impose example thresholds. Keep the API and its owned database real for integration tests; virtualize genuine third parties according to the environment design.
-7. Run the scoped tests in the authorized test environment. Record commands, target/version, results, skipped checks, and missing coverage. Exercise healthy and deliberately broken controls in a disposable environment when available; report detection separately from a green run.
+7. Run the scoped tests in the authorized test environment. Record commands, target/version, results, skipped checks, and missing coverage. Use optional fault controls only when authorized and useful in a disposable environment; report detection separately from a green run.
+
+When building or extending tests, read [executable API slices](references/incremental-api-tests.md). Complete and run one observable behavior before expanding coverage; a healthy existing service needs no artificially failing test.
 
 ## Stable state, cleanup and coverage invariants
 

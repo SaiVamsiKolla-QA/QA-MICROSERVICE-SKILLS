@@ -17,4 +17,4 @@ The [runnable test](../../qa-playwright-api-authoring/examples/orders/api.spec.m
 
 With existing Ajv, compile the selected response schema once and include validate.errors in the failure message. With existing Zod, include safeParse errors and select strict/loose object policy from the contract. Match installed majors. No dependency migration or zero-maintenance coverage claim is prescribed.
 
-Locally revised from the upstream schema reference recorded in ../SOURCE.json; removed speculative migration/codegen claims and unavailable-tool commands. Read [state details](response-state-cleanup.md) only when needed.
+Locally revised from the upstream schema reference; removed speculative migration/codegen claims and unavailable-tool commands. Read [state details](response-state-cleanup.md) only when needed.

@@ -16,4 +16,4 @@ The config starts [server.mjs](server.mjs) on loopback port 33177. API_BASE_URL 
 
 [mapping.json](mapping.json) preserves original example IDs, clauses, assertions and uncovered gaps. Supplemental price/list probes have no approved Zephyr ID. Its authored execution fields are not a current test report.
 
-The tests and fixture were relocated from tools/qa/lab-tests; the server was simplified from the synthetic lab implementation to healthy behavior, without campaign fault switches. Historical controllers and results are locally archived and are not dependencies. Upstream notices remain with the supporting skill references; [MIT license](LICENSE).
+The tests and fixture were relocated from tools/qa/lab-tests; the server was simplified from the synthetic lab implementation to healthy behavior, without campaign fault switches. Historical controllers and results are locally archived and are not dependencies. Upstream notices are consolidated in the root license file; [MIT license](../../../../../LICENSE).

@@ -7,6 +7,15 @@ description: Review existing microservice test code for assertion quality, relia
 
 Read the project's AGENTS.md, optional `.agents/qa-project-context.md`, test configuration, fixtures, requirements, and API contracts. Infer existing conventions before asking questions. Limit review to the requested files or suite; reviewing does not authorize broad rewrites or new CI gates.
 
+For a large suite sample by service, risk and assertion pattern, including a known good control. Identify exclusions. For release advice tie changed risks to the tested build, environment, skipped or flaky checks and agreed gates. State what remains unknown before recommending a decision. For optimization measure cost first and preserve distinct defect checks.
+
+Trace each material assertion to independent evidence. Report service, test, file and line, expression, requirement revision, plausible escape or false alarm, severity, correction and verification. Classify separately from confidence (explain evidence quality).
+
+- Strong verifies the scoped rule and discriminates a plausible wrong result. Partial checks only part of the rule. Weak accepts the targeted defect.
+- Redundant adds no distinct conditions or detection. Invalid contradicts approved behavior. Requires Human Review means authority is absent or conflicting.
+
+Separate execution, green result, justified expectation, meaningful discrimination and observed detection. Check reachability through guards, empty loops and helpers. A correct test needs no invented finding.
+
 ## Workflow
 
 1. Identify the review scope and map tests to documented behavior and approved Zephyr cases where available. Distinguish missing requirements from missing tests.
@@ -14,8 +23,8 @@ Read the project's AGENTS.md, optional `.agents/qa-project-context.md`, test con
 3. Check shared mutable data, order dependence, auth leakage, swallowed cleanup errors, retries, arbitrary sleeps, and failure messages. Keep the API under test real; virtualize genuine third-party dependencies only where appropriate to the test scope.
 4. Review duplication by inputs, oracle, and detection behavior. Similar assertions or common endpoints alone do not establish redundancy. Check data-driven tests follow the project's Playwright conventions rather than imposing Jest-only APIs.
 5. For application testability, inspect dependency injection, side-effect isolation, independently testable business rules, and narrow interfaces. Suggest changes only when supported by an observed problem.
-6. Run the scoped suite when the environment and dependencies are available. Preserve red, skipped, blocked, and unrun results. Use repeated or parallel runs to investigate suspected instability; a static review remains useful when execution is unavailable.
-7. Use mutation testing or controlled faults when available and relevant. Establish a healthy baseline first, verify the altered behavior was exercised, and report detected and missed faults. Do not invent a score or require a generic percentage gate.
+6. For authorized execution only, run the scoped suite when the environment and dependencies are available. Preserve red, skipped, blocked, and unrun results. Use repeated or parallel runs to investigate suspected instability; a static review remains useful when execution is unavailable.
+7. Use mutation testing or controlled faults only when authorized, isolated and relevant. Establish a healthy baseline first, verify the altered behavior was exercised, and report detected and missed faults. Do not invent a score or require a generic percentage gate.
 
 ## References
 

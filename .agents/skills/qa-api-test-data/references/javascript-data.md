@@ -1,6 +1,6 @@
 # Small JavaScript data factories and owned resources
 
-Load when implementing/extending factories and fixtures. Adapted from Currents core/test-data.md and core/fixtures-hooks.md with supporting API/suite guidance; [source record](currents-source.json), [MIT notice](currents-LICENSE.md).
+Load when implementing/extending factories and fixtures. Adapted from Currents core/test-data.md and core/fixtures-hooks.md with supporting API/suite guidance; [MIT notice](../../../../LICENSE).
 
 Use the consumer's existing factory/auth strategy. Plain payload defaults plus explicit overrides are enough when the domain is small:
 

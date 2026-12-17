@@ -41,7 +41,7 @@ For bodyless responses, redirects or cookie authentication, read [HTTP contracts
 
 ## Source and deliberate adaptations
 
-Adapted selectively from Currents Software Inc., playwright-best-practices-skill, MIT; see currents-LICENSE.md and currents-source.json. Reviewed paths: testing-patterns/api-testing.md, core/fixtures-hooks.md, core/test-suite-structure.md, core/test-data.md under playwright-best-practices/.
+Adapted selectively from Currents Software Inc., playwright-best-practices-skill, MIT; see the root [LICENSE](../../../../LICENSE). Reviewed paths: testing-patterns/api-testing.md, core/fixtures-hooks.md, core/test-suite-structure.md, core/test-data.md under playwright-best-practices/.
 
 Retained request-context fixtures, direct assertions, independent feature grouping, fixture teardown, simple factories/overrides and parameterized tables. Converted examples to JavaScript ESM and existing local exports. Replaced module counters/timestamp IDs, shared mutable setup and cleanup after success only with reserved ownership and failure-safe teardown. Added independent business oracles, stable-state/schema separation and Zephyr clause mappings. Did not import browser/POM, mocking of the API under test, Faker, database rollback, generic clients, unsupported latency claims or speculative project configuration.
 

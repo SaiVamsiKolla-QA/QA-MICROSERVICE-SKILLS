@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask"
+  short_description: "Choose the next microservice QA step"
+policy:
+  allow_implicit_invocation: false

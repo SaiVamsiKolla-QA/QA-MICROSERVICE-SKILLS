@@ -1,6 +1,6 @@
 # Simplify changed JavaScript API code
 
-Locally adapted and changed from Anthropic's Code Simplifier agent, under [Apache-2.0](licenses/code-simplifier-APACHE-2.0.txt). [Pinned source and adaptation record](javascript-sources.json). Removed Claude configuration, model selection, React/Props and TypeScript return-type instructions. This is a review procedure within existing QA skills, not a new agent or skill.
+Locally adapted and changed from Anthropic's Code Simplifier agent, under [Apache-2.0](../../../../LICENSE). Removed Claude configuration, model selection, React/Props and TypeScript return-type instructions. This is a review procedure within existing QA skills, not a new agent or skill.
 
 1. Identify changed tests/helpers and the contract clauses/Zephyr cases they must preserve. Inspect only enough surrounding code to understand dependencies; keep unrelated refactors out of scope unless broader review was requested.
 2. Ask: **Could another QA understand this change, diagnose its failures and extend it using existing examples?** Check names, visible HTTP actions/inputs/oracles, responsibility boundaries and error context. Report an actual debugging/extension cost, not an arrow-versus-declaration preference.

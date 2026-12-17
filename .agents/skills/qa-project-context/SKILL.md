@@ -18,4 +18,4 @@ Use this skill to onboard a consuming project or refresh missing/stale facts. It
 
 Output: concise sourced project facts, material unknowns and the next useful action. [Upstream examples](references/examples.md) are fictional structure examples, not defaults.
 
-[Source and adaptation](SOURCE.json); [license](LICENSE).
+[license](../../../LICENSE).

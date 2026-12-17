@@ -1,6 +1,6 @@
 # Selected modern JavaScript patterns for API QA
 
-Locally adapted from Seth Hobson's Modern JavaScript Patterns; changed for this repository's JavaScript Playwright API conventions. [Source/revision](javascript-sources.json), [MIT notice](licenses/wshobson-MIT.txt). This supporting reference is not another authoring skill.
+Locally adapted from Seth Hobson's Modern JavaScript Patterns; changed for this repository's JavaScript Playwright API conventions. [MIT notice](../../../../LICENSE). This supporting reference is not another authoring skill.
 
 Use purposeful names such as `ownedOrders`, `expectedTotalCents` and `cleanupErrors`; distinguish a response from its parsed body. Keep small responsibilities such as payload construction or schema checks separate without hiding the test's business action. Preserve existing ESM exports/import extensions; do not convert a consumer's module system just to match an example.
 
